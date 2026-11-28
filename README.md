@@ -77,8 +77,6 @@ Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Th
 
 ## License
 
-Haltungs-App is licensed under the [Functional Source License, Version 1.1, MIT Future License](LICENSE.md) (FSL-1.1-MIT).
-
-In short: you may use, study, modify and share the app for any purpose **except** building a competing commercial product or service from it. Each released version automatically becomes available under the MIT license two years after its release.
+Haltungs-App is licensed under the [MIT License](LICENSE).
 
 The name "Haltungs-App" and the app icon are not covered by the license.

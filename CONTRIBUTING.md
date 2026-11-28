@@ -24,4 +24,4 @@ This adds a `Signed-off-by: Your Name <you@example.com>` line to the commit.
 
 ## License of contributions
 
-By contributing, you agree that your contribution is licensed under the project's license (FSL-1.1-MIT, see [LICENSE.md](LICENSE.md)) and that the licensor may also offer it under other terms, for example a commercial license.
+By contributing, you agree that your contribution is licensed under the MIT License (see [LICENSE](LICENSE)).

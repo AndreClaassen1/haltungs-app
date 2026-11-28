@@ -1,0 +1,1 @@
+Der Quellcode der Haltungs-App steht jetzt unter der MIT-Lizenz statt unter der Functional Source License. Er darf damit ohne Einschränkung genutzt, verändert und weitergegeben werden; Name und App-Icon bleiben ausgenommen.
